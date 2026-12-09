@@ -1,0 +1,872 @@
+[
+ {
+  "step": 0,
+  "val_loss": 4.54256409406662,
+  "elapsed_s": 1.0,
+  "sample": "def \\B\"$rm\\bLrf%c\"i1vZG?\"&bi`9~~df_D,VVNamyT_?VG8v1g\"ioBx,4)Ue5*C6#P;d,uC&e{Gz:@T~|T^PXZ6mat%azu,myy3~neG5`m9LFv%YR,]!jH|,m%"
+ },
+ {
+  "step": 0,
+  "train_loss": 4.546672344207764,
+  "grad_norm": 7.309,
+  "lr": 1.5e-05
+ },
+ {
+  "step": 50,
+  "train_loss": 2.8631019592285156,
+  "grad_norm": 1.368,
+  "lr": 0.0007648820341228356
+ },
+ {
+  "step": 100,
+  "train_loss": 2.6088876724243164,
+  "grad_norm": 0.941,
+  "lr": 0.0015140656853189307
+ },
+ {
+  "step": 150,
+  "train_loss": 2.370593786239624,
+  "grad_norm": 1.127,
+  "lr": 0.0022618579924074908
+ },
+ {
+  "step": 200,
+  "train_loss": 2.161599636077881,
+  "grad_norm": 0.766,
+  "lr": 0.002992604558747169
+ },
+ {
+  "step": 250,
+  "val_loss": 2.068808764219284,
+  "elapsed_s": 68.0,
+  "sample": "def ar a s mo de oin is.\n             infst. = irandectale_dst\n                     allt Nope turorere(steturintingernt, bla"
+ },
+ {
+  "step": 250,
+  "train_loss": 1.992645263671875,
+  "grad_norm": 0.824,
+  "lr": 0.002988450562854644
+ },
+ {
+  "step": 300,
+  "train_loss": 1.8871873617172241,
+  "grad_norm": 0.96,
+  "lr": 0.002983379259803436
+ },
+ {
+  "step": 350,
+  "train_loss": 1.9716277122497559,
+  "grad_norm": 1.35,
+  "lr": 0.002977394125211339
+ },
+ {
+  "step": 400,
+  "train_loss": 1.9794269800186157,
+  "grad_norm": 1.083,
+  "lr": 0.0029704992609906377
+ },
+ {
+  "step": 450,
+  "train_loss": 1.8644121885299683,
+  "grad_norm": 1.061,
+  "lr": 0.0029626993925368633
+ },
+ {
+  "step": 500,
+  "val_loss": 1.7310329973697662,
+  "elapsed_s": 137.3,
+  "sample": "def string socking thile non expistionse\n                                                                sener.__wrearsssose"
+ },
+ {
+  "step": 500,
+  "train_loss": 1.8319495916366577,
+  "grad_norm": 1.738,
+  "lr": 0.002953999865490242
+ },
+ {
+  "step": 550,
+  "train_loss": 1.7219732999801636,
+  "grad_norm": 1.401,
+  "lr": 0.0029444066420720606
+ },
+ {
+  "step": 600,
+  "train_loss": 1.7791751623153687,
+  "grad_norm": 1.486,
+  "lr": 0.0029339262969984574
+ },
+ {
+  "step": 650,
+  "train_loss": 1.5904932022094727,
+  "grad_norm": 1.845,
+  "lr": 0.002922566012974441
+ },
+ {
+  "step": 700,
+  "train_loss": 1.5752606391906738,
+  "grad_norm": 1.415,
+  "lr": 0.002910333575771222
+ },
+ {
+  "step": 750,
+  "val_loss": 1.557727038860321,
+  "elapsed_s": 210.0,
+  "sample": "def the alles.\n        if esult sye not sicaning oder for name it not a the action.\n                # bline wounrd as thare "
+ },
+ {
+  "step": 750,
+  "train_loss": 1.5612826347351074,
+  "grad_norm": 1.53,
+  "lr": 0.0028972373688902374
+ },
+ {
+  "step": 800,
+  "train_loss": 1.437144160270691,
+  "grad_norm": 1.884,
+  "lr": 0.002883286367817511
+ },
+ {
+  "step": 850,
+  "train_loss": 1.372562050819397,
+  "grad_norm": 1.74,
+  "lr": 0.002868490133872312
+ },
+ {
+  "step": 900,
+  "train_loss": 1.519561767578125,
+  "grad_norm": 1.84,
+  "lr": 0.0028528588076542965
+ },
+ {
+  "step": 950,
+  "train_loss": 1.430792212486267,
+  "grad_norm": 2.75,
+  "lr": 0.002836403102093653
+ },
+ {
+  "step": 1000,
+  "val_loss": 1.50277940928936,
+  "elapsed_s": 279.8,
+  "sample": "def buffererered uscaplly so compthive\n          if self.sockie ==== tril_self.processs(velsec.set_lock__namespath, moductes"
+ },
+ {
+  "step": 1000,
+  "train_loss": 1.5572032928466797,
+  "grad_norm": 1.761,
+  "lr": 0.0028191342951089924
+ },
+ {
+  "step": 1050,
+  "train_loss": 1.47133207321167,
+  "grad_norm": 1.932,
+  "lr": 0.0028010642218780244
+ },
+ {
+  "step": 1100,
+  "train_loss": 1.4290050268173218,
+  "grad_norm": 2.007,
+  "lr": 0.0027822052667263223
+ },
+ {
+  "step": 1150,
+  "train_loss": 1.3490381240844727,
+  "grad_norm": 2.886,
+  "lr": 0.0027625703546397215
+ },
+ {
+  "step": 1200,
+  "train_loss": 1.406628966331482,
+  "grad_norm": 2.52,
+  "lr": 0.002742172942406179
+ },
+ {
+  "step": 1250,
+  "val_loss": 1.3804785013198853,
+  "elapsed_s": 351.4,
+  "sample": "def ot neer for mattype is None\n          return self.___cls_,\n                     log= self._ochar.connt = 'M' %s % comodu"
+ },
+ {
+  "step": 1250,
+  "train_loss": 1.2353358268737793,
+  "grad_norm": 1.79,
+  "lr": 0.0027210270093931677
+ },
+ {
+  "step": 1300,
+  "train_loss": 1.4379826784133911,
+  "grad_norm": 1.844,
+  "lr": 0.002699147047966911
+ },
+ {
+  "step": 1350,
+  "train_loss": 1.2988486289978027,
+  "grad_norm": 1.8,
+  "lr": 0.0026765480535600418
+ },
+ {
+  "step": 1400,
+  "train_loss": 1.280804991722107,
+  "grad_norm": 2.121,
+  "lr": 0.0026532455143944826
+ },
+ {
+  "step": 1450,
+  "train_loss": 1.3356127738952637,
+  "grad_norm": 2.271,
+  "lr": 0.0026292554008665882
+ },
+ {
+  "step": 1500,
+  "val_loss": 1.3904883414506912,
+  "elapsed_s": 425.0,
+  "sample": "def __default_eng__ | ___init__\n                                         incid + {sp__}+ replate(add:)\n                    m"
+ },
+ {
+  "step": 1500,
+  "train_loss": 1.2225534915924072,
+  "grad_norm": 2.49,
+  "lr": 0.002604594154601839
+ },
+ {
+  "step": 1550,
+  "train_loss": 1.2955902814865112,
+  "grad_norm": 1.633,
+  "lr": 0.0025792786771865676
+ },
+ {
+  "step": 1600,
+  "train_loss": 1.4138116836547852,
+  "grad_norm": 1.834,
+  "lr": 0.0025533263185844586
+ },
+ {
+  "step": 1650,
+  "train_loss": 1.2145732641220093,
+  "grad_norm": 2.938,
+  "lr": 0.002526754865245748
+ },
+ {
+  "step": 1700,
+  "train_loss": 1.424820899963379,
+  "grad_norm": 1.775,
+  "lr": 0.0024995825279172804
+ },
+ {
+  "step": 1750,
+  "val_loss": 1.3442883342504501,
+  "elapsed_s": 495.2,
+  "sample": "def morid a so bootstrache (optmatter\n                                                        if isinstanced.prepess.chash.d"
+ },
+ {
+  "step": 1750,
+  "train_loss": 1.3202015161514282,
+  "grad_norm": 1.749,
+  "lr": 0.002471827929161773
+ },
+ {
+  "step": 1800,
+  "train_loss": 1.316243052482605,
+  "grad_norm": 1.673,
+  "lr": 0.002443510090594839
+ },
+ {
+  "step": 1850,
+  "train_loss": 1.3050060272216797,
+  "grad_norm": 1.96,
+  "lr": 0.002414648419848524
+ },
+ {
+  "step": 1900,
+  "train_loss": 1.1915920972824097,
+  "grad_norm": 1.663,
+  "lr": 0.002385262697270286
+ },
+ {
+  "step": 1950,
+  "train_loss": 1.3233062028884888,
+  "grad_norm": 1.739,
+  "lr": 0.002355373062366531
+ },
+ {
+  "step": 2000,
+  "val_loss": 1.3012804090976715,
+  "elapsed_s": 565.7,
+  "sample": "def modules import\n    # This freere code to the locases dict.\n        raise ValueError(\"\\r  intern_unportError(\"doc\", \"assc"
+ },
+ {
+  "step": 2000,
+  "train_loss": 1.2789841890335083,
+  "grad_norm": 1.911,
+  "lr": 0.0023250000000000002
+ },
+ {
+  "step": 2050,
+  "train_loss": 1.1969670057296753,
+  "grad_norm": 1.648,
+  "lr": 0.0022941643263504714
+ },
+ {
+  "step": 2100,
+  "train_loss": 1.206188678741455,
+  "grad_norm": 2.787,
+  "lr": 0.002262887174648388
+ },
+ {
+  "step": 2150,
+  "train_loss": 1.2171798944473267,
+  "grad_norm": 2.693,
+  "lr": 0.0022311899806911986
+ },
+ {
+  "step": 2200,
+  "train_loss": 1.1980562210083008,
+  "grad_norm": 1.78,
+  "lr": 0.0021990944681523302
+ },
+ {
+  "step": 2250,
+  "val_loss": 1.223385438323021,
+  "elapsed_s": 646.7,
+  "sample": "def and\n                             '\\uf5'   #  0x67 -> LASPACERSE MARKESS PARES SOLATED SIGN\n                             "
+ },
+ {
+  "step": 2250,
+  "train_loss": 1.2701029777526855,
+  "grad_norm": 3.362,
+  "lr": 0.002166622633692871
+ },
+ {
+  "step": 2300,
+  "train_loss": 1.1887089014053345,
+  "grad_norm": 1.719,
+  "lr": 0.0021337967318861557
+ },
+ {
+  "step": 2350,
+  "train_loss": 1.1816858053207397,
+  "grad_norm": 2.625,
+  "lr": 0.0021006392599655912
+ },
+ {
+  "step": 2400,
+  "train_loss": 1.1660469770431519,
+  "grad_norm": 1.609,
+  "lr": 0.002067172942406179
+ },
+ {
+  "step": 2450,
+  "train_loss": 1.041215181350708,
+  "grad_norm": 2.239,
+  "lr": 0.002033420715350296
+ },
+ {
+  "step": 2500,
+  "val_loss": 1.2574897408485413,
+  "elapsed_s": 719.9,
+  "sample": "def for oising in\n\n        # if isinstance it from is to a in brose provide\n       if given self._seclose:\n             # If"
+ },
+ {
+  "step": 2500,
+  "train_loss": 1.2134935855865479,
+  "grad_norm": 2.316,
+  "lr": 0.0019994057108884034
+ },
+ {
+  "step": 2550,
+  "train_loss": 1.1872045993804932,
+  "grad_norm": 1.988,
+  "lr": 0.0019651512412054723
+ },
+ {
+  "step": 2600,
+  "train_loss": 1.2228392362594604,
+  "grad_norm": 2.23,
+  "lr": 0.001930680782603975
+ },
+ {
+  "step": 2650,
+  "train_loss": 1.090016484260559,
+  "grad_norm": 2.268,
+  "lr": 0.0018960179594143991
+ },
+ {
+  "step": 2700,
+  "train_loss": 1.1083382368087769,
+  "grad_norm": 2.9,
+  "lr": 0.0018611865278043115
+ },
+ {
+  "step": 2750,
+  "val_loss": 1.2037446647882462,
+  "elapsed_s": 793.0,
+  "sample": "def _getattr(self, explick):\n               self._lock_keys.extraget = None\n\n              dict = gettdomain\n              s"
+ },
+ {
+  "step": 2750,
+  "train_loss": 1.2223002910614014,
+  "grad_norm": 3.302,
+  "lr": 0.00182621035949707
+ },
+ {
+  "step": 2800,
+  "train_loss": 1.1261937618255615,
+  "grad_norm": 1.893,
+  "lr": 0.0017911134254113327
+ },
+ {
+  "step": 2850,
+  "train_loss": 0.9883475303649902,
+  "grad_norm": 1.754,
+  "lr": 0.0017559197792325909
+ },
+ {
+  "step": 2900,
+  "train_loss": 1.0847995281219482,
+  "grad_norm": 2.448,
+  "lr": 0.0017206535409279744
+ },
+ {
+  "step": 2950,
+  "train_loss": 1.0481995344161987,
+  "grad_norm": 1.616,
+  "lr": 0.0016853388802156289
+ },
+ {
+  "step": 3000,
+  "val_loss": 1.242597296833992,
+  "elapsed_s": 864.8,
+  "sample": "def filename:\n        return func\n\n\ndef _exception(s):\n    \"\"\"Console an slater any any surlead exception an orouid-chunksiz"
+ },
+ {
+  "step": 3000,
+  "train_loss": 1.1102659702301025,
+  "grad_norm": 1.611,
+  "lr": 0.0016500000000000002
+ },
+ {
+  "step": 3050,
+  "train_loss": 1.0114496946334839,
+  "grad_norm": 2.56,
+  "lr": 0.0016146611197843717
+ },
+ {
+  "step": 3100,
+  "train_loss": 1.0054454803466797,
+  "grad_norm": 1.534,
+  "lr": 0.0015793464590720258
+ },
+ {
+  "step": 3150,
+  "train_loss": 1.2139819860458374,
+  "grad_norm": 1.684,
+  "lr": 0.0015440802207674098
+ },
+ {
+  "step": 3200,
+  "train_loss": 1.0798605680465698,
+  "grad_norm": 1.29,
+  "lr": 0.0015088865745886677
+ },
+ {
+  "step": 3250,
+  "val_loss": 1.140319675207138,
+  "elapsed_s": 937.2,
+  "sample": "def get_address(self, fieldname, filename):\n        \"\"\"\n                      floader.cond(other, context)\n\n                "
+ },
+ {
+  "step": 3250,
+  "train_loss": 1.1069263219833374,
+  "grad_norm": 1.411,
+  "lr": 0.0014737896405029305
+ },
+ {
+  "step": 3300,
+  "train_loss": 1.177793264389038,
+  "grad_norm": 1.713,
+  "lr": 0.001438813472195688
+ },
+ {
+  "step": 3350,
+  "train_loss": 0.9083766937255859,
+  "grad_norm": 1.647,
+  "lr": 0.0014039820405856009
+ },
+ {
+  "step": 3400,
+  "train_loss": 1.1615017652511597,
+  "grad_norm": 2.002,
+  "lr": 0.0013693192173960254
+ },
+ {
+  "step": 3450,
+  "train_loss": 1.1073153018951416,
+  "grad_norm": 1.177,
+  "lr": 0.0013348487587945279
+ },
+ {
+  "step": 3500,
+  "val_loss": 1.124512106180191,
+  "elapsed_s": 1007.1,
+  "sample": "def _class_mtember(self, base, title, id):\n        return self._contents\n\n        return _bacK_sevel_send(self._buf)\n\n    de"
+ },
+ {
+  "step": 3500,
+  "train_loss": 1.0728925466537476,
+  "grad_norm": 1.8,
+  "lr": 0.0013005942891115973
+ },
+ {
+  "step": 3550,
+  "train_loss": 1.0851813554763794,
+  "grad_norm": 2.093,
+  "lr": 0.001266579284649705
+ },
+ {
+  "step": 3600,
+  "train_loss": 0.9791321754455566,
+  "grad_norm": 1.771,
+  "lr": 0.0012328270575938213
+ },
+ {
+  "step": 3650,
+  "train_loss": 1.2770013809204102,
+  "grad_norm": 1.604,
+  "lr": 0.0011993607400344094
+ },
+ {
+  "step": 3700,
+  "train_loss": 1.1006970405578613,
+  "grad_norm": 1.825,
+  "lr": 0.0011662032681138447
+ },
+ {
+  "step": 3750,
+  "val_loss": 1.1206865459680557,
+  "elapsed_s": 1077.2,
+  "sample": "def __meatch__(s, (cls, print), subproces):\n                              posible(\"Pass\", \"Tha\")\n              if path is NO"
+ },
+ {
+  "step": 3750,
+  "train_loss": 1.047685980796814,
+  "grad_norm": 1.552,
+  "lr": 0.0011333773663071288
+ },
+ {
+  "step": 3800,
+  "train_loss": 1.1260119676589966,
+  "grad_norm": 1.493,
+  "lr": 0.0011009055318476695
+ },
+ {
+  "step": 3850,
+  "train_loss": 1.1125311851501465,
+  "grad_norm": 1.752,
+  "lr": 0.0010688100193088012
+ },
+ {
+  "step": 3900,
+  "train_loss": 1.082936406135559,
+  "grad_norm": 1.305,
+  "lr": 0.001037112825351612
+ },
+ {
+  "step": 3950,
+  "train_loss": 1.0666686296463013,
+  "grad_norm": 1.598,
+  "lr": 0.0010058356736495286
+ },
+ {
+  "step": 4000,
+  "val_loss": 1.0977903082966805,
+  "elapsed_s": 1144.6,
+  "sample": "def _bdataclass_exception._format(exc):\n                        b'__return__.__name__`_,_problevel.get_lastr(obj, _getp_fact"
+ },
+ {
+  "step": 4000,
+  "train_loss": 1.039690613746643,
+  "grad_norm": 1.375,
+  "lr": 0.0009750000000000004
+ },
+ {
+  "step": 4050,
+  "train_loss": 0.9004688262939453,
+  "grad_norm": 1.331,
+  "lr": 0.0009446269376334691
+ },
+ {
+  "step": 4100,
+  "train_loss": 0.8711177706718445,
+  "grad_norm": 1.488,
+  "lr": 0.000914737302729714
+ },
+ {
+  "step": 4150,
+  "train_loss": 0.8706933856010437,
+  "grad_norm": 1.567,
+  "lr": 0.0008853515801514761
+ },
+ {
+  "step": 4200,
+  "train_loss": 1.0128202438354492,
+  "grad_norm": 2.877,
+  "lr": 0.0008564899094051616
+ },
+ {
+  "step": 4250,
+  "val_loss": 1.1164370775222778,
+  "elapsed_s": 1214.8,
+  "sample": "def is_authentication(obj, actions, args):\n                         try:\n                   return codecs.traceback(sys.trea"
+ },
+ {
+  "step": 4250,
+  "train_loss": 0.7980914115905762,
+  "grad_norm": 1.403,
+  "lr": 0.0008281720708382271
+ },
+ {
+  "step": 4300,
+  "train_loss": 1.0294795036315918,
+  "grad_norm": 1.363,
+  "lr": 0.0008004174720827198
+ },
+ {
+  "step": 4350,
+  "train_loss": 1.0019789934158325,
+  "grad_norm": 1.665,
+  "lr": 0.0007732451347542522
+ },
+ {
+  "step": 4400,
+  "train_loss": 1.1293009519577026,
+  "grad_norm": 1.454,
+  "lr": 0.0007466736814155414
+ },
+ {
+  "step": 4450,
+  "train_loss": 1.006803035736084,
+  "grad_norm": 1.346,
+  "lr": 0.000720721322813432
+ },
+ {
+  "step": 4500,
+  "val_loss": 1.088787481188774,
+  "elapsed_s": 1283.8,
+  "sample": "def file_file_fileobj():\n            return file.filename\n\n        return self._lookup_recurse\n\n    def _progedModule_callba"
+ },
+ {
+  "step": 4500,
+  "train_loss": 0.950291097164154,
+  "grad_norm": 1.939,
+  "lr": 0.0006954058453981609
+ },
+ {
+  "step": 4550,
+  "train_loss": 0.823015034198761,
+  "grad_norm": 1.117,
+  "lr": 0.0006707445991334117
+ },
+ {
+  "step": 4600,
+  "train_loss": 0.9709808230400085,
+  "grad_norm": 2.151,
+  "lr": 0.0006467544856055181
+ },
+ {
+  "step": 4650,
+  "train_loss": 0.976637065410614,
+  "grad_norm": 1.715,
+  "lr": 0.0006234519464399583
+ },
+ {
+  "step": 4700,
+  "train_loss": 1.0359371900558472,
+  "grad_norm": 1.496,
+  "lr": 0.0006008529520330895
+ },
+ {
+  "step": 4750,
+  "val_loss": 1.075998105108738,
+  "elapsed_s": 1351.2,
+  "sample": "def __name__(self, name=name):\n        return self._forkserver in self._encode1(), 1)\n\n    # Encoding, input, so a unary do "
+ },
+ {
+  "step": 4750,
+  "train_loss": 0.962297260761261,
+  "grad_norm": 1.382,
+  "lr": 0.0005789729906068326
+ },
+ {
+  "step": 4800,
+  "train_loss": 0.944564163684845,
+  "grad_norm": 1.4,
+  "lr": 0.0005578270575938212
+ },
+ {
+  "step": 4850,
+  "train_loss": 1.0493416786193848,
+  "grad_norm": 1.638,
+  "lr": 0.0005374296453602789
+ },
+ {
+  "step": 4900,
+  "train_loss": 0.9779014587402344,
+  "grad_norm": 1.407,
+  "lr": 0.0005177947332736777
+ },
+ {
+  "step": 4950,
+  "train_loss": 0.8441495895385742,
+  "grad_norm": 1.25,
+  "lr": 0.0004989357781219756
+ },
+ {
+  "step": 5000,
+  "val_loss": 1.071957841515541,
+  "elapsed_s": 1420.4,
+  "sample": "def __name__(self, path):\n        result = self.filename\n        frame = _self.path_path_request(path)\n        if name <= 0:"
+ },
+ {
+  "step": 5000,
+  "train_loss": 0.8859922885894775,
+  "grad_norm": 1.201,
+  "lr": 0.00048086570489100773
+ },
+ {
+  "step": 5050,
+  "train_loss": 0.9341309070587158,
+  "grad_norm": 1.258,
+  "lr": 0.00046359689790634664
+ },
+ {
+  "step": 5100,
+  "train_loss": 0.8366532325744629,
+  "grad_norm": 1.291,
+  "lr": 0.0004471411923457035
+ },
+ {
+  "step": 5150,
+  "train_loss": 1.152596354484558,
+  "grad_norm": 1.916,
+  "lr": 0.0004315098661276882
+ },
+ {
+  "step": 5200,
+  "train_loss": 0.914053201675415,
+  "grad_norm": 1.256,
+  "lr": 0.000416713632182489
+ },
+ {
+  "step": 5250,
+  "val_loss": 1.07530427724123,
+  "elapsed_s": 1490.6,
+  "sample": "def user_function(isinstance, path=None):\n        return False\n\n    def __empty__(self):\n        return parent.__qualname__["
+ },
+ {
+  "step": 5250,
+  "train_loss": 0.8940913081169128,
+  "grad_norm": 1.275,
+  "lr": 0.0004027626311097629
+ },
+ {
+  "step": 5300,
+  "train_loss": 1.0297521352767944,
+  "grad_norm": 1.943,
+  "lr": 0.00038966642422877764
+ },
+ {
+  "step": 5350,
+  "train_loss": 0.9283837676048279,
+  "grad_norm": 1.6,
+  "lr": 0.0003774339870255593
+ },
+ {
+  "step": 5400,
+  "train_loss": 0.8577172160148621,
+  "grad_norm": 1.489,
+  "lr": 0.00036607370300154263
+ },
+ {
+  "step": 5450,
+  "train_loss": 0.9483413100242615,
+  "grad_norm": 3.086,
+  "lr": 0.0003555933579279394
+ },
+ {
+  "step": 5500,
+  "val_loss": 0.9956468790769577,
+  "elapsed_s": 1559.9,
+  "sample": "def __init__(self, size):\n        if self._get_conn_less:\n            int(options)\n        except AttributeError:\n          "
+ },
+ {
+  "step": 5500,
+  "train_loss": 0.9815817475318909,
+  "grad_norm": 1.291,
+  "lr": 0.00034600013450975794
+ },
+ {
+  "step": 5550,
+  "train_loss": 0.9264430999755859,
+  "grad_norm": 1.434,
+  "lr": 0.00033730060746313666
+ },
+ {
+  "step": 5600,
+  "train_loss": 1.0384255647659302,
+  "grad_norm": 1.6,
+  "lr": 0.0003295007390093625
+ },
+ {
+  "step": 5650,
+  "train_loss": 0.9588086009025574,
+  "grad_norm": 1.718,
+  "lr": 0.0003226058747886613
+ },
+ {
+  "step": 5700,
+  "train_loss": 1.0305849313735962,
+  "grad_norm": 1.781,
+  "lr": 0.0003166207401965642
+ },
+ {
+  "step": 5750,
+  "val_loss": 1.046971172094345,
+  "elapsed_s": 1631.9,
+  "sample": "def __class__(self, other):\n        \"\"\"Given to the cleanup\n            # the continue of the sentral address tries that the"
+ },
+ {
+  "step": 5750,
+  "train_loss": 0.9303399920463562,
+  "grad_norm": 1.438,
+  "lr": 0.00031154943714535604
+ },
+ {
+  "step": 5800,
+  "train_loss": 1.08441960811615,
+  "grad_norm": 1.568,
+  "lr": 0.00030739544125283106
+ },
+ {
+  "step": 5850,
+  "train_loss": 0.9906961917877197,
+  "grad_norm": 1.687,
+  "lr": 0.00030416159946027727
+ },
+ {
+  "step": 5900,
+  "train_loss": 0.9541473388671875,
+  "grad_norm": 1.678,
+  "lr": 0.0003018501280813254
+ },
+ {
+  "step": 5950,
+  "train_loss": 0.9207134246826172,
+  "grad_norm": 2.002,
+  "lr": 0.00030046261128299773
+ },
+ {
+  "step": 6000,
+  "val_loss": 1.0344736576080322,
+  "elapsed_s": 1700.9,
+  "sample": "def extended_address([)]:]):\n                    if not len(productor):\n                    for name, version in process_end"
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "val_loss_nats": 1.0281,
+ "val_bits_per_char": 1.4833,
+ "val_chars": 149952,
+ "params": 475296,
+ "baseline_unigram_nats": 3.282,
+ "baseline_bigram_nats": 2.423,
+ "uniform_nats": 4.564,
+ "train_seconds": 1701,
+ "steps": 6000
+}

@@ -1,0 +1,28 @@
+corpus: 3,000,000 chars, vocab 96, train 2,850,000 / val 150,000
+model: 475,296 parameters, config GPTConfig(vocab_size=96, block_size=96, n_layers=4, n_heads=4, dim=96, seed=0)
+step     0 | val loss 4.543 |      1s
+step   250 | val loss 2.069 |     68s
+step   500 | val loss 1.731 |    137s
+step   750 | val loss 1.558 |    210s
+step  1000 | val loss 1.503 |    280s
+step  1250 | val loss 1.380 |    351s
+step  1500 | val loss 1.390 |    425s
+step  1750 | val loss 1.344 |    495s
+step  2000 | val loss 1.301 |    566s
+step  2250 | val loss 1.223 |    647s
+step  2500 | val loss 1.257 |    720s
+step  2750 | val loss 1.204 |    793s
+step  3000 | val loss 1.243 |    865s
+step  3250 | val loss 1.140 |    937s
+step  3500 | val loss 1.125 |   1007s
+step  3750 | val loss 1.121 |   1077s
+step  4000 | val loss 1.098 |   1145s
+step  4250 | val loss 1.116 |   1215s
+step  4500 | val loss 1.089 |   1284s
+step  4750 | val loss 1.076 |   1351s
+step  5000 | val loss 1.072 |   1420s
+step  5250 | val loss 1.075 |   1491s
+step  5500 | val loss 0.996 |   1560s
+step  5750 | val loss 1.047 |   1632s
+step  6000 | val loss 1.034 |   1701s
+saved checkpoints/tinygpt.npz in 1701s total
